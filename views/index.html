@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <title>Список задач</title>
+    <link rel="stylesheet" href="./index.css">
+  </head>
+  <body>
+    <h1>Мои задачи</h1>
+    <div class="task-list">
+      <div class="task-item"><span>0. Задача 1</span><a class="delete-link" href="/delete?index=0">[Удалить]</a></div>
+      <div class="task-item"><span>1. Задача 2</span><a class="delete-link" href="/delete?index=1">[Удалить]</a></div>
+    </div>
+    <div class="add-section">
+      <h3>Добавить задачу</h3>
+      <p>Нажмите на ссылку, чтобы добавить задачу в список:</p><a class="example-link" href="/add?task=Выпить+кофе">+ Добавить "Выпить кофе"</a><a class="example-link" href="/add?task=Написать+код">+ Добавить "Написать код"</a><a class="example-link" href="/add?task=Погулять">+ Добавить "Погулять"</a>
+      <hr>
+      <p class="text">Чтобы добавить свою задачу, введите в браузере:</p><code>http://localhost:3000/add?task=ВАШ_ТЕКСТ</code>
+    </div>
+  </body>
+</html>

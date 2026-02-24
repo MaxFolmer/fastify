@@ -1,0 +1,25 @@
+doctype html
+html(lang="ru")
+  head
+    meta(charset="UTF-8")
+    link(rel="stylesheet", href="./index.css")
+
+  body
+    h1 Список задач
+
+    div#tasks
+      each task in tasks
+        div.task-item(id=`task-${task.id}`)
+          div.task-info
+            span.task-id ID: #{task.id}
+            span.task-name(id=`name-${task.id}`) #{task.name}
+          div.actions
+            button.btn-edit(onclick=`editTask('${task.id}')`) Редактировать
+            button.btn-delete(onclick=`deleteTask('${task.id}')`) Удалить
+
+    div.add-form
+      h3 Новая задача
+      input#newTaskName(type="text" placeholder="Что нужно сделать?")
+      button.btn-add(onclick="addTask()") Добавить
+
+    script(src="./index.js")
